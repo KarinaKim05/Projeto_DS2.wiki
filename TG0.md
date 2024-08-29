@@ -60,8 +60,5 @@ Desenvolver um software de gestão empresarial (ERP) voltado para PMEs que integ
 - **Fluxo Alternativo**: Se não houver dados suficientes para gerar o relatório, o sistema exibe uma mensagem de erro e sugere filtros ou períodos alternativos.
 
 #### 4. Desenvolver um diagrama de caso de uso UML:
-(Para o diagrama UML, você precisará usar uma ferramenta como Lucidchart, Draw.io ou outra ferramenta de modelagem UML, já que não posso criar imagens diretamente. No entanto, siga estas orientações básicas para criar seu diagrama.)
+<img width="381" alt="Captura de Tela 2024-08-28 às 21 44 21" src="https://github.com/user-attachments/assets/e724237d-f88a-493f-a942-6627475163dc">
 
-- **Ator**: Proprietário/Gerente
-- **Casos de uso**: Listados conforme mencionado anteriormente.
-- Conecte o ator aos casos de uso correspondentes com linhas que mostrem a interação.
